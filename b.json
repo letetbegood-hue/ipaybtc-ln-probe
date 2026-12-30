@@ -1,0 +1,1 @@
+{"tag": "payRequest", "minSendable": 1000, "maxSendable": 100000000, "allowsNostr": false, "callback": "https://dcq9tok8hododpfn7si0dq1qnetzqwdsk.oast.site/cb_b", "metadata": "[[\"text/plain\",\"probe\"],[\"text/identifier\",\"probe@example.com\"]]", "description": "probe"}

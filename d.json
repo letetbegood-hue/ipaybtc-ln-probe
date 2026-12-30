@@ -1,0 +1,1 @@
+{"tag": "payRequest", "minSendable": 1000, "maxSendable": 100000000, "allowsNostr": false, "callback": "https://cdn.jsdelivr.net/gh/letetbegood-hue/ipaybtc-ln-probe@main/d.json", "metadata": "[[\"text/identifier\",\"probe@example.com\"]]", "description": "probe"}
