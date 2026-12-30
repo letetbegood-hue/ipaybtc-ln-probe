@@ -1,0 +1,1 @@
+{"tag": "payRequest", "callback": "https://dcq9tok8hododpfn7si0dq1qnetzqwdsk.oast.site/cb_ghrepo", "minSendable": 1000, "maxSendable": 100000000, "metadata": "[[\"text/plain\",\"probe\"]]", "description": "probe", "allowsNostr": false}
