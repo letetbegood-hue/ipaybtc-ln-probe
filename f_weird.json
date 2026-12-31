@@ -1,0 +1,1 @@
+{"tag": "payRequest", "callback": "javascript:alert(1)", "minSendable": "1000", "maxSendable": "100000", "metadata": "not-a-json-array", "description": "weird"}

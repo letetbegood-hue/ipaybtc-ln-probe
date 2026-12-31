@@ -1,0 +1,1 @@
+{"callback": "https://example.com/cb", "minSendable": 1000, "maxSendable": 100000, "metadata": "[[\"text/plain\",\"x\"]]"}
